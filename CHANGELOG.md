@@ -1,0 +1,11 @@
+# Changelog
+
+All notable changes to this package are documented here. The format follows Keep a Changelog; versions follow SemVer.
+
+## Unreleased
+
+## 0.1.0 - 2026-12-09
+
+- First release: service provider, `Sureformation` facade, webhook route with signature check and de-duplication, typed Laravel events per event family, `sureformation:ping` and `sureformation:webhook:test`, and `Sureformation::fake()`.
+- Laravel 11, 12 and 13 (PHP 8.2+).
+- The PHP SDK's Irish signature methods and `companies->uploadDocument()`; the new events `formation.signatures_required`, `formation.signatures_completed`, `filing.awaiting_signature`, `company.claim_verified` and `company.claim_rejected` arrive as `FormationWebhook`, `FilingWebhook` and `CompanyWebhook`.

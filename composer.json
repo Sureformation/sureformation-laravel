@@ -1,0 +1,64 @@
+{
+    "name": "sureformation/sureformation-laravel",
+    "description": "Official Laravel package for the Sure Formation Partner API: service provider, facade, webhook route with signature check and events, Artisan commands and a test fake.",
+    "type": "library",
+    "keywords": [
+        "sureformation",
+        "laravel",
+        "company formation",
+        "companies house",
+        "cro",
+        "api",
+        "sdk",
+        "webhooks"
+    ],
+    "homepage": "https://github.com/Sureformation/sureformation-laravel",
+    "support": {
+        "issues": "https://github.com/Sureformation/sureformation-laravel/issues",
+        "source": "https://github.com/Sureformation/sureformation-laravel",
+        "docs": "https://developers.sureformation.co.uk"
+    },
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Sure Formation",
+            "homepage": "https://sureformation.co.uk"
+        }
+    ],
+    "require": {
+        "php": "^8.2",
+        "illuminate/support": "^11.0 || ^12.0 || ^13.0",
+        "sureformation/sureformation-php": "^0.1"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^9.0 || ^10.0 || ^11.0",
+        "phpunit/phpunit": "^10.5 || ^11.0 || ^12.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Sureformation\\Laravel\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Sureformation\\Laravel\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Sureformation\\Laravel\\SureformationServiceProvider"
+            ],
+            "aliases": {
+                "Sureformation": "Sureformation\\Laravel\\Facades\\Sureformation"
+            }
+        }
+    },
+    "scripts": {
+        "test": "phpunit"
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "stable"
+}
