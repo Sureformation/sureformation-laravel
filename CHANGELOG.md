@@ -4,6 +4,10 @@ All notable changes to this package are documented here. The format follows Keep
 
 ## Unreleased
 
+## 0.1.1 - 2026-12-10
+
+- Drop Laravel 11: it is out of security support and Composer blocks every 11.x release for open security advisories.
+
 ## 0.1.0 - 2026-12-09
 
 - First release: service provider, `Sureformation` facade, webhook route with signature check and de-duplication, typed Laravel events per event family, `sureformation:ping` and `sureformation:webhook:test`, and `Sureformation::fake()`.

@@ -4,7 +4,7 @@
 
 The Laravel package for the Sure Formation Partner API, built on [`sureformation/sureformation-php`](https://github.com/Sureformation/sureformation-php). It gives you a facade, a webhook route that verifies the signature and fires Laravel events, Artisan commands, and `Sureformation::fake()` for tests.
 
-- Laravel 11, 12 or 13; PHP 8.2+.
+- Laravel 12 or 13; PHP 8.2+.
 - `sf_test_…` keys use the sandbox host, `sf_live_…` keys the live host.
 - Retries with backoff (honouring `Retry-After`), an automatic `Idempotency-Key` on POSTs, one exception class per error type, cursor auto-pagination: all from the PHP SDK.
 
