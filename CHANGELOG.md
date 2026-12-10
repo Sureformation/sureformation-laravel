@@ -4,6 +4,8 @@ All notable changes to this package are documented here. The format follows Keep
 
 ## Unreleased
 
+- Docs: the name check example shows the new optional `company_type` argument from the PHP SDK.
+
 ## 0.1.1 - 2026-12-10
 
 - Drop Laravel 11: it is out of security support and Composer blocks every 11.x release for open security advisories.

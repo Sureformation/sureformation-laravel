@@ -28,6 +28,8 @@ Check it works: `php artisan sureformation:ping`.
 use Sureformation\Laravel\Facades\Sureformation;
 
 $check = Sureformation::nameCheck()->check('uk', 'Acme Widgets Ltd');
+// Optional, UK only: check the ending against the company type (private_shares, private_guarantee, plc, llp)
+// $check = Sureformation::nameCheck()->check('uk', 'Acme Widgets Ltd', [], 'private_shares');
 
 $formation = Sureformation::formations()->create([
     'market' => 'uk',
