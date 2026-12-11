@@ -2,8 +2,9 @@
 
 All notable changes to this package are documented here. The format follows Keep a Changelog; versions follow SemVer.
 
-## Unreleased
+## 0.2.0 - 2026-12-11
 
+- Requires `sureformation/sureformation-php` ^0.2: `Sureformation::balance()->retrieve($market)` and `->entries($market, $params)` now take the market (`uk` or `ie`), which the API requires.
 - Docs: the name check example shows the new optional `company_type` argument from the PHP SDK.
 
 ## 0.1.1 - 2026-12-10
