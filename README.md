@@ -45,7 +45,7 @@ Sureformation::formations()->updateDeclarations($formation->id, [/* declarations
 Sureformation::formations()->submit($formation->id, ['billing_method' => 'balance']);
 ```
 
-Resources are `partner`, `formations`, `companies`, `filings`, `serviceRequests`, `documents`, `products`, `nameCheck`, `balance`, `customers`, `webhookEndpoints`, `events` and `sandbox`; each is available as `Sureformation::formations()` or `app(SureformationClient::class)->formations`. See the [PHP SDK](https://github.com/Sureformation/sureformation-php) for every method.
+Resources are `partner`, `formations`, `companies`, `filings`, `serviceRequests`, `documents`, `products`, `officeAddresses`, `nameCheck`, `balance`, `customers`, `webhookEndpoints`, `events` and `sandbox`; each is available as `Sureformation::formations()` or `app(SureformationClient::class)->formations`. See the [PHP SDK](https://github.com/Sureformation/sureformation-php) for every method.
 
 ## An Irish formation
 

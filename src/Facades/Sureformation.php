@@ -24,6 +24,7 @@ use Sureformation\SureformationClient;
  * @method static \Sureformation\Service\ServiceRequestService serviceRequests()
  * @method static \Sureformation\Service\DocumentService documents()
  * @method static \Sureformation\Service\ProductService products()
+ * @method static \Sureformation\Service\OfficeAddressService officeAddresses()
  * @method static \Sureformation\Service\NameCheckService nameCheck()
  * @method static \Sureformation\Service\BalanceService balance()
  * @method static \Sureformation\Service\CustomerService customers()

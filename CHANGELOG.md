@@ -2,6 +2,10 @@
 
 All notable changes to this package are documented here. The format follows Keep a Changelog; versions follow SemVer.
 
+## 0.3.0 - 2026-12-11
+
+- Requires `sureformation/sureformation-php` ^0.3: `Sureformation::officeAddresses()->all()` lists the UK office addresses supplied with our address products.
+
 ## 0.2.0 - 2026-12-11
 
 - Requires `sureformation/sureformation-php` ^0.2: `Sureformation::balance()->retrieve($market)` and `->entries($market, $params)` now take the market (`uk` or `ie`), which the API requires.

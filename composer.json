@@ -28,7 +28,7 @@
     "require": {
         "php": "^8.2",
         "illuminate/support": "^12.0 || ^13.0",
-        "sureformation/sureformation-php": "^0.2"
+        "sureformation/sureformation-php": "^0.3"
     },
     "require-dev": {
         "orchestra/testbench": "^10.0 || ^11.0",
